@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 환경/비밀
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 임시 서버 로그
+.server.out
+.server.err

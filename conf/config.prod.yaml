@@ -1,0 +1,38 @@
+app:
+  env: production
+  host: "0.0.0.0"
+  port: 8000
+  debug: false
+
+jwt:
+  secret_key: CHANGE-THIS-TO-STRONG-SECRET-KEY-IN-PROD
+
+cors:
+  allow_origins:
+    - "https://your-frontend-domain.com"
+
+mysql:
+  host: prod-mysql-host
+  port: 3306
+  user: prod_user
+  password: CHANGE-THIS
+  database: app_db
+  pool_size: 20
+  max_overflow: 40
+
+oracle:
+  host: prod-oracle-host
+  port: 1521
+  service: GSCMDB
+  user: gscm_user
+  password: CHANGE-THIS
+  readonly: true
+
+impala:
+  host: prod-impala-host
+  port: 21050
+  database: nscm_db
+  user: impala_user
+  password: CHANGE-THIS
+  auth_mechanism: PLAIN
+  use_ssl: true

@@ -1,0 +1,39 @@
+app:
+  env: development
+  host: "0.0.0.0"
+  port: 8000
+  debug: true
+
+jwt:
+  secret_key: dev-secret-key-change-in-production
+
+cors:
+  allow_origins:
+    - "http://localhost:3000"
+    - "http://localhost:8080"
+
+mysql:
+  host: localhost
+  port: 3306
+  user: root
+  password: password
+  database: app_db
+  pool_size: 5
+  max_overflow: 10
+
+oracle:
+  host: localhost
+  port: 1521
+  service: GSCMDB
+  user: gscm_user
+  password: password
+  readonly: true
+
+impala:
+  host: localhost
+  port: 21050
+  database: nscm_db
+  user: impala_user
+  password: password
+  auth_mechanism: PLAIN
+  use_ssl: false

@@ -1,0 +1,24 @@
+fastapi==0.111.0
+uvicorn==0.30.0
+pyyaml==6.0.1
+pydantic==2.7.0
+pydantic-settings==2.3.0
+
+# JWT
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# MySQL
+sqlalchemy==2.0.30
+pymysql==1.1.0
+
+# Oracle (cx_Oracle 후속작; Python 3.12 지원, thin 모드라 Oracle 클라이언트 불필요)
+oracledb==2.2.0
+
+# Impala/Kudu (thrift 는 impyla 가 호환 버전을 자동 선택하도록 핀 제거)
+impyla==0.19.0
+thrift-sasl==0.4.3
+
+# 데이터처리
+polars==0.20.31
+pandas==2.2.2
